@@ -1,0 +1,11 @@
+{
+  "peer_id": "peer1",
+  "ip": "127.0.0.1",
+  "port": 5001,
+  "neighbors": [
+    {"ip": "127.0.0.1", "port": 5002}
+  ],
+  "file": "fileA.bin",
+  "block_size": 1024,
+  "mode": "seeder"
+}

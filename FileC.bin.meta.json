@@ -1,0 +1,7 @@
+{
+    "filename": "FileC.bin",
+    "size": 10485760,
+    "block_size": 1024,
+    "num_blocks": 10240,
+    "hash": "538dbfeaabcc253a923d7882386c0b93d24a478cc1dd49c8e1d5b0d524b17876"
+}
